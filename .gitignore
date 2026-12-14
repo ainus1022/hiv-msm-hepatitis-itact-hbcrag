@@ -1,0 +1,10 @@
+# 患者識別子を含むため、いかなる形でも公開しない
+output/
+*.csv
+*.xlsx
+*.xls
+*.dta
+*.log
+__pycache__/
+*.pyc
+.DS_Store

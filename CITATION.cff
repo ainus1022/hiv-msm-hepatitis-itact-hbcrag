@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Seroprevalence of viral hepatitis markers and high-sensitivity iTACT-HBcrAg in men who have sex with men living with HIV in Tokyo: analysis code"
+type: software
+authors:
+  - family-names: Okazaki
+    given-names: Aiko
+    affiliation: "The University of Tokyo"
+license: MIT
+date-released: "2026-12-14"

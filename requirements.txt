@@ -1,0 +1,17 @@
+# PWH肝炎論文 Figure/数値 再現環境
+# 検証環境: Python 3.10.12
+#
+#   pip install -r requirements.txt
+#
+# 患者フロー図には graphviz の `dot` バイナリが別途必要:
+#   macOS:  brew install graphviz
+#   Ubuntu: sudo apt install graphviz
+
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.3
+statsmodels==0.15.0
+matplotlib==3.10.9
+matplotlib-venn==1.1.2
+openpyxl==3.1.5
+pillow>=10.0        # TIFF(LZW) 書き出し用
