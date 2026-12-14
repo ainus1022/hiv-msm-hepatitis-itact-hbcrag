@@ -15,6 +15,8 @@ Two items in the article are abstracted from the medical record rather than comp
 history of AIDS in Table 1, and the case-level listing in Table 3 (`07` links that listing to
 the study dataset).
 
+Archived at Zenodo: https://doi.org/10.5281/zenodo.25178593 (all versions).
+
 ## Data availability
 
 The individual-level dataset is **not included here**. It contains potentially identifying
